@@ -3,10 +3,10 @@
 This is a workflow with included toolkit of helpers, and functions using
 PDFcraft editing, read & write tools to assist in lite-editing of pdfs (optimal for resume tweaks, low Levenshtein Distance applications, etc. in Python, precursor for agentic harness.
 
-                                                                        PDF Craft
+                                     PDF Craft for Routine File Editing
                                               
-                                                         |MCP | FILE | MEMORY | READ,WRITE & REPLACE
-                                                         ===========================================
+                          |MCP | FILE | MEMORY | READ,WRITE & REPLACE
+                          ===========================================
                                 ASSUMES: 
                                 WORK/your_resume.pdf -- 
                                 ========================
