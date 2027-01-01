@@ -3,22 +3,35 @@
 This is a workflow with included toolkit of helpers, and functions using
 PDFcraft editing, read & write tools to assist in lite-editing of pdfs (optimal for resume tweaks, low Levenshtein Distance applications, etc. in Python, precursor for agentic harness.
 
-                                     PDF Craft for Routine File Editing
-                                              
-                          |MCP | FILE | MEMORY | READ,WRITE & REPLACE
-                          ===========================================
-                                ASSUMES: 
-                                WORK/your_resume.pdf -- 
-                                ========================
-                                ` bash python pdfcraft_tool.py
-                                  [Dialogue, asks for title --> enter your file name or new file name]
-                                  [Dialogue, asks for Page --> Paragraph/line ---> "Your edit" --> Underline section? [Y/N] Y: "Re-enter underlined section"]
-          
-                                  Generated File
-                                  ==========================
-                      
-                                
 
+## Setup
 
-1. Locate file to edit, address the lines/paragraphs in document, and reconcile pages (if any)
-2. Enter the edits written by you or AI hand-offs and exporting of the .pdf replacement.
+1. Download `pdfcraft-cli-<ver>-macos-universal.zip` from the
+   [PdfCraft releases page](https://github.com/storytold/pdfcraft/releases).
+2. Put the `pdfcraft-cli` file in a `bin` folder.
+3. Place a Routinely edited PDF in 'work'.
+
+```
+pdfcraft-agent/
+├── pdfcraft_tool.py
+├── bin/pdfcraft-cli
+└── work/your_resume.pdf
+```
+
+## Usage
+
+```bash
+python3 pdfcraft_tool.py
+```
+or, you can also give the name straight away: `python3 pdfcraft_tool.py your_file/resume`
+
+| Prompt | What to enter |
+|---|---|
+| `Enter pdf name` | A file in `work`, or a new name to create one |
+| `Text for the new pdf` | Asked only for a new name |
+| `Page number` | Enter for page 1 |
+| `Paragraph number` | A number from the printed list. Enter for 2 |
+| `New text` | The whole paragraph as you want it. Enter to cancel |
+| `Words to underline` | Words exactly as they appear in the new text, or Enter for none |
+
+An edit is saved as `work/<name>_<date>-<time>.pdf` and opened. The original base file is not changed.
